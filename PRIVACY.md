@@ -1,8 +1,8 @@
 # Ambient Everything — Privacy Policy
 
-Last updated: September 21, 2026
+Last updated: November 29, 2026
 
-Ambient Everything is made by Openly Geek LLC. This policy covers the iPhone app and this policy page. You can listen without creating an account. The app does not sell personal information or use advertising identifiers, targeted advertising, cross-app advertising tracking, or session replay.
+Ambient Everything is made by Openly Geek LLC. This policy covers the iPhone and iPad app and this policy page. You can listen without creating an account. The app does not sell personal information or use advertising identifiers, targeted advertising, cross-app advertising tracking, or session replay.
 
 ## Sound belongs to your session
 
@@ -11,6 +11,8 @@ Echoes of Now and Pulse Grid Playground temporarily remember short sounds from y
 Places to Drift can play without microphone access. You can stop capture, stop playback, or revoke microphone permission in iOS Settings. A frozen-memory mode can continue transforming existing sounds after new microphone capture stops. Background listening may continue while an active audio session is running; leaving the app does not necessarily stop that session.
 
 If you choose to save a clip, the app creates a recording of the composed output, which may contain recognizable sounds or voices. Saved files remain on your device or in the destination you choose. Sharing sends that file to the people or service you select; their privacy practices apply. This is separate from the optional voice-feedback feature described below.
+
+Living Postcards deliberately captures three short sounds after you choose Capture. The draft stays in memory until you choose Keep postcard. A kept postcard contains the three source recordings, its name and musical parameters so you can replay and transform it later; it is not just a recording of the composed output. Sharing a postcard sends all three sounds to your chosen recipient or service. Preview them before sharing, especially when voices are audible. Saved postcards remain locally until you delete them; deleting a postcard does not remove copies you previously shared. Playing a saved postcard does not require microphone access. Postcards do not include location or camera data.
 
 ## Motion, camera, and optional speech
 
@@ -21,6 +23,12 @@ Device motion, orientation, touch, time of day, and audio-route information can 
 When you enable local weather and grant location access, the app rounds its location to a coarse grid before requesting weather and a city/locality from Apple. Apple receives that coarse location to provide those services. The app does not send your microphone recordings with these requests or keep an exact-coordinate history. Weather can influence selected soundscapes. A saved clip may include the current weather and city/locality in its filename and metadata when available and authorized; sharing the clip can reveal that context.
 
 You can disable weather in the app or revoke location access in iOS Settings. Time, motion, and soundscapes still work without weather. Apple's handling of its services is described in its [privacy policy](https://www.apple.com/legal/privacy/) and [Weather privacy information](https://www.apple.com/legal/privacy/data/en/weather/).
+
+## Optional nearby-water data
+
+When you enable Nearby water data in Underwater and already have location access, the app uses its approximate location on your device to select the nearest supported lake buoy within 60 miles. This optional feature currently supports Lake Washington and Lake Sammamish in King County, Washington. It requests the full supported buoy feed from King County; it does not send your coordinates or microphone audio with that request. Like other web services, the provider receives ordinary request information such as your IP address and the app's User-Agent to handle the request.
+
+The app displays the measurement time and marks stale readings. These provisional measurements may be unavailable and do not represent the water around you. Disable Nearby water data, leave Underwater, or revoke location access to stop new buoy requests. See the [King County lake-buoy data source](https://green2.kingcounty.gov/lake-buoy/default.aspx).
 
 ## Optional device-audio visualization
 
