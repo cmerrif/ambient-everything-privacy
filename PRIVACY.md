@@ -1,6 +1,6 @@
 # Ambient Everything — Privacy Policy
 
-Last updated: November 29, 2026
+Last updated: December 1, 2026
 
 Ambient Everything is made by Openly Geek LLC. This policy covers the iPhone and iPad app and this policy page. You can listen without creating an account. The app does not sell personal information or use advertising identifiers, targeted advertising, cross-app advertising tracking, or session replay.
 
@@ -8,11 +8,13 @@ Ambient Everything is made by Openly Geek LLC. This policy covers the iPhone and
 
 Echoes of Now and Pulse Grid Playground temporarily remember short sounds from your microphone, process them on your device, and return them as music. Memory Bubbles lets you deliberately capture short sounds for a temporary interactive session. These memories are not sent to Openly Geek or to an audio-processing service. They age out or are released when their experience ends; an active save/export may finish before its resources are released.
 
+Home can also weave nearby sounds into its living drone. If you have already granted microphone permission, Home listening starts while that surface is visible in the foreground unless you have turned it off. The Home control shows when audio is being received and lets you turn listening off; your choice persists. If permission has not been granted, the app waits until you choose to bring your room into the drone before requesting it. Home listening stops when Home is no longer active or the app backgrounds. These short memories stay on your device temporarily and are not saved automatically. The instrumental drone remains available without microphone access.
+
 Places to Drift can play without microphone access. You can stop capture, stop playback, or revoke microphone permission in iOS Settings. A frozen-memory mode can continue transforming existing sounds after new microphone capture stops. Background listening may continue while an active audio session is running; leaving the app does not necessarily stop that session.
 
 If you choose to save a clip, the app creates a recording of the composed output, which may contain recognizable sounds or voices. Saved files remain on your device or in the destination you choose. Sharing sends that file to the people or service you select; their privacy practices apply. This is separate from the optional voice-feedback feature described below.
 
-Living Postcards deliberately captures three short sounds after you choose Capture. The draft stays in memory until you choose Keep postcard. A kept postcard contains the three source recordings, its name and musical parameters so you can replay and transform it later; it is not just a recording of the composed output. Sharing a postcard sends all three sounds to your chosen recipient or service. Preview them before sharing, especially when voices are audible. Saved postcards remain locally until you delete them; deleting a postcard does not remove copies you previously shared. Playing a saved postcard does not require microphone access. Postcards do not include location or camera data.
+Living Postcards has been retired. Earlier builds could save and share three source recordings together with a name and musical parameters. Updating does not silently erase those existing local files; the current app no longer creates, opens or shares postcards. Removing the app removes its local app data, but does not remove exported copies or backups. Previously shared postcards may still contain recognizable voices and other original sounds. They did not include location or camera data.
 
 ## Motion, camera, and optional speech
 
