@@ -1,12 +1,16 @@
 # Ambient Everything — Privacy Policy
 
-Last updated: December 1, 2026
+Last updated: December 4, 2026
 
 Ambient Everything is made by Openly Geek LLC. This policy covers the iPhone and iPad app and this policy page. You can listen without creating an account. The app does not sell personal information or use advertising identifiers, targeted advertising, cross-app advertising tracking, or session replay.
 
 ## Sound belongs to your session
 
 Echoes of Now and Pulse Grid Playground temporarily remember short sounds from your microphone, process them on your device, and return them as music. Memory Bubbles lets you deliberately capture short sounds for a temporary interactive session. These memories are not sent to Openly Geek or to an audio-processing service. They age out or are released when their experience ends; an active save/export may finish before its resources are released.
+
+Continuous Harmony is off by default. When enabled, it keeps the last ten accepted sounds evolving in temporary memory until newer captures replace them or the session ends. A suggestion after repeated quiet gaps does not turn it on without your choice. You can turn it off in Settings → Sound & listening.
+
+The eight musical composition scenes, including Tin Parliament, Found 808 and Tidal Mind, can revisit selected excerpts for up to eight minutes. Longer musical memory optionally enables that history in other microphone scenes. This is a bounded collection of short excerpts, not eight minutes of continuous recording. The archive holds at most thirty-two excerpts, with sixty seconds of audio in total; Tin Parliament holds at most thirty. It stays in memory on your device and is cleared with the session. Enabling either setting does not itself grant microphone access or save recordings.
 
 Home can also weave nearby sounds into its living drone. If you have already granted microphone permission, Home listening starts while that surface is visible in the foreground unless you have turned it off. The Home control shows when audio is being received and lets you turn listening off; your choice persists. If permission has not been granted, the app waits until you choose to bring your room into the drone before requesting it. Home listening stops when Home is no longer active or the app backgrounds. These short memories stay on your device temporarily and are not saved automatically. The instrumental drone remains available without microphone access.
 
